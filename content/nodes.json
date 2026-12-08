@@ -174,6 +174,13 @@
       "type": "concept",
       "isMainNode": false,
       "parentNode": "etc"
+    },
+    {
+      "id": "article-20261208-sr5n",
+      "label": "第一章　ファム・ファタールとは何か",
+      "type": "concept",
+      "isMainNode": false,
+      "parentNode": "etc"
     }
   ]
 }
