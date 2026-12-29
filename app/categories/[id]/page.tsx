@@ -28,7 +28,7 @@ export default function CategoryPage({ params }: { params: { id: string } }) {
   const articles = getAllArticles()
     .filter((a) => a.categories?.includes(node.id))
     .sort(
-      (a, b) =>
+      (b, a) =>
         new Date(b.publishedAt ?? 0).getTime() - new Date(a.publishedAt ?? 0).getTime()
     );
   const description = CATEGORY_DESCRIPTIONS[node.id];
