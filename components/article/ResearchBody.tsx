@@ -1,4 +1,5 @@
 import ReactMarkdown from "react-markdown";
+import { remarkSoftBreaks } from "@/lib/remarkSoftBreaks";
 
 interface ResearchBodyProps {
   content: string;
@@ -17,6 +18,7 @@ export default function ResearchBody({ content }: ResearchBodyProps) {
       }}
     >
       <ReactMarkdown
+        remarkPlugins={[remarkSoftBreaks]}
         components={{
           h2: ({ children }) => (
             <h2
