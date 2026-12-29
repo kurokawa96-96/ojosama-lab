@@ -3,7 +3,7 @@ import { getAllArticles } from "@/lib/content";
 
 export default function ArticlesPage() {
   const articles = getAllArticles().sort(
-    (a, b) => new Date(b.publishedAt ?? 0).getTime() - new Date(a.publishedAt ?? 0).getTime()
+    (b, a) => new Date(b.publishedAt ?? 0).getTime() - new Date(a.publishedAt ?? 0).getTime()
   );
 
   return (
